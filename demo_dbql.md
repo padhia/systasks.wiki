@@ -19,7 +19,7 @@ Column          | Description
 `TotCPU`        | Total CPU time consumed by statement type
 `TotIO`         | Totoal number IOs issued by statement type
 
-## `example.pptx`
+## `demo_dbql.pptx`
 Presentation containing bar charts built using information from `stmttypes.csv`
 1. **Statement type frequency**: Number of statements by statement type
 1. **CPU by statement type**: Total CPU time consumed by statement type
