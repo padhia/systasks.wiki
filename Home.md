@@ -2,13 +2,14 @@
 
 # Metrics
 
-1. concurrency
-1. dbql_core
+1. [[Concurrency|concurrency]]
+1. [[DBQL Core|dbql_core]]
+1. [[Feature Usage|feature_usage]]
 
 # Solutions
 
-1. compete_snowflake
+1. [[Compete SnowFlake|snowflake]]
 
 # Samples
-1. [[demo_all]]
-1. [[demo_dbql]]
+1. [[Demo 1|demo1]]
+1. [[Demo 2|demo2]]
