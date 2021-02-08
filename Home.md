@@ -1,4 +1,4 @@
-`tdcsm2` application includes several *collections* which are group of playbooks and their artifacts. These collections are frequently checked for any updates and automatically refreshed when required. Following describes included collections and available playbooks.
+`tdcoa` application includes several *collections* which are group of tasklists and their artifacts. These collections are frequently checked for any updates and automatically refreshed when required. Following describes included collections and available tasklists.
 
 # Metrics
 
