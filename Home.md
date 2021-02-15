@@ -5,6 +5,8 @@
 1. [[Concurrency|concurrency]]
 1. [[DBQL Core|dbql_core]]
 1. [[Feature Usage|feature_usage]]
+1. [[Dimensions|dimensions]]
+1. [[Database Objects|dbobjects]]
 
 # Solutions
 
